@@ -1,0 +1,266 @@
+/* ===== Общие стили ===== */
+body {
+    font-family: "Open Sans", sans-serif;
+}
+
+.container {
+    max-width: 1190px;
+    padding: 0 20px;
+    margin: auto;
+}
+
+section {
+    margin-top: 24px;
+}
+
+h2 {
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 150%;
+    text-transform: uppercase;
+    color: #ff690d;
+}
+
+p {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    color: #30393f;
+}
+
+
+
+/* ===== Discount Info Section ===== */
+.discount-info__wrapper {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.discount-info__content {
+    max-width: 729px;
+    width: 100%;
+}
+
+.discount-info__image-wrap {
+    max-width: 392px;
+    width: 100%;
+}
+
+/* Кнопки в блоке скидок */
+.discount-info__buttons {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-top: 24px;
+    max-width: 496px;
+    width: 100%;
+}
+
+.discount-info__btn {
+    border-radius: 8px;
+    padding: 16px 0;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 135%;
+    text-transform: uppercase;
+    max-width: max-content;
+    width: 100%;
+}
+
+.discount-info__btn--oils {
+    padding: 16px 36px;
+    background: #ff6f00;
+    color: #fff;
+}
+
+.discount-info__btn--filters {
+    border: 1px solid #ff6f00;
+    padding: 16px 36px 16px 24px;
+    color: #ff6f00;
+}
+
+
+
+/* ===== Promo Conditions Section ===== */
+.promo-conditions__title {
+    margin-bottom: 8px;
+}
+
+.promo-conditions__list {
+    list-style: none;
+    padding: 0;
+}
+  
+.promo-conditions__item {
+    position: relative;
+    display: block;
+    padding-left: 32px;
+    margin-bottom: 8px;
+}
+  
+/* Используем SVG вместо стандартной нумерации */
+.promo-conditions__item::before {
+    content: ""; 
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 24px;
+    height: 24px;
+    background: url("../img/list-number.svg") no-repeat center / contain;
+}
+
+
+
+/* ===== Belt Rules Section ===== */
+.belt-rules__wrap {
+    border-radius: 16px;
+    background: 
+      linear-gradient(145deg, #d9d9d9 0%, #fff 100%),
+      rgba(0, 10, 18, 0.04);
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 16px;
+}
+
+.belt-rules__content {
+    max-width: 824px;
+    width: 100%;
+    padding: 32px 16px 32px 32px;
+}
+
+.belt-rules__image-wrap {
+    max-width: 310px;
+    width: 100%;
+    height: 100%;
+}
+
+.belt-rules__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.belt-rules__text {
+    font-family: "Roboto", sans-serif;
+    font-weight: 900;
+    font-size: 24px;
+    line-height: 117%;
+    color: rgba(0, 10, 18, 0.87);
+    margin-bottom: 24px;
+}
+
+.belt-rules__list {
+    list-style: none;
+    padding: 0;
+}
+  
+.belt-rules__item {
+    position: relative;
+    display: block;
+    padding-left: 32px;
+    margin-bottom: 8px;
+}
+  
+/* SVG для нумерации красным цветом */
+.belt-rules__item::before {
+    content: ""; 
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 16px;
+    height: 16px;
+    background: url("../img/list-number-red.svg") no-repeat center / contain;
+}
+
+
+
+/* ===== Oil Selection Section ===== */
+.oil-selection__row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+    gap: 16px;
+    padding: 32px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.5);
+}
+
+.oil-selection__button {
+    border-radius: 8px;
+    padding: 16px 36px 16px 24px;
+    background: #ff690d;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 135%;
+    text-transform: uppercase;
+    color: #fff;
+    max-width: max-content;
+    width: 100%;
+}
+
+.oil-selection__text {
+    max-width: 907px;
+    width: 100%;
+}
+
+
+/* ===== Contact Buttons ===== */
+.contact-buttons__wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 48px;
+    margin-bottom: 81px;
+}
+
+.contact-buttons__btn--phone {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    border-radius: 8px;
+    border: 1px solid #ff6f00;
+    padding: 16px 36px 16px 24px;
+    max-width: max-content;
+}
+
+/* Иконка телефона */
+.contact-buttons__btn--phone::before {
+    content: '';
+    width: 24px;
+    height: 24px;
+    background-image: url('../img/icon-phone.svg');
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+/* SVG номера */
+.contact-buttons__btn--phone::after {
+    content: '';
+    width: 70px;
+    height: 23px;
+    background-image: url('../img/icon-number.svg');
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.contact-buttons__btn--shops {
+    border-radius: 8px;
+    padding: 16px 36px;
+    background: #ff6f00;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 135%;
+    text-transform: uppercase;
+    color: #fff;
+    max-width: max-content;
+    width: 100%;
+}
